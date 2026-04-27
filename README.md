@@ -1,7 +1,3 @@
-This README is designed to be the "face" of your project. It explains the technical approach, the results, and provides clear instructions for anyone else to use your work.
-
----
-
 # Iris Species Classifier 🌸
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
 [![Scikit-Learn](https://img.shields.io/badge/Library-Scikit--Learn-orange)](https://scikit-learn.org/)
@@ -96,5 +92,6 @@ print(f"The predicted species is: {species[0]}")
 * `label_encoder.pkl`: The encoder used to map integers back to species names.
 
 ---
-**Author:** [Your Name]  
+**Author:** Kritika Ghosh
+
 **Dataset Source:** [Kaggle - Iris Dataset](https://www.kaggle.com/datasets/bhanupratapbiswas/iris-classification-dataset)
